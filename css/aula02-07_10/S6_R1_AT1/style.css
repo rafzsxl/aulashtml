@@ -1,0 +1,120 @@
+* {/**/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Comic Sans MS";
+}
+
+body {
+    background-color: #0F172A;
+    color: #F8FAFC;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+div {
+    size: 200px;
+}
+
+/* cabeçalho - header  */
+header {
+    background-color: #1E293B;
+    color: #71deb3;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    height: 30px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Rodapé - footer */
+footer {
+    background-color: #1E293B;
+    color: #94A3B8;
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+    border-top: 1px solid #334155;
+}
+
+.container-paragrafos {
+    display: flex;
+    /* Ativa o modo Flexbox */
+    gap: 20px;
+    /* Cria um espaço de 20px entre os parágrafos */
+}
+
+.container-paragrafos p {
+    flex: 1;
+    /* Faz com que os 3 dividam o espaço igualmente */
+    margin: 0;
+    /* Remove as margens padrão do <p> se necessário */
+}
+
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    width: 300px;
+    border-radius: 5px;
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+}
+
+.container {
+    padding: 2px 16px;
+}
+
+main {
+    background-color: #0c0e1f;
+    display: flex;
+    align-items: flex-start;
+    /* colunas começam no topo */
+    gap: 30px;
+    margin: 20px;
+    padding: 20px;
+}
+
+.coluna {
+    flex: 1;
+    /* as 3 colunas dividem o espaço igualmente */
+    display: flex;
+    flex-direction: column;
+    /* card em cima, banner embaixo */
+    gap: 15px;
+}
+
+.card {
+    width: 100%;
+    /* card ocupa toda a largura da coluna */
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    object-position: top;
+    /* imagem alinhada ao topo */
+}
+
+.card h4,
+.card p {
+    padding: 8px 12px;
+}

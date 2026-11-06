@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio Profissional - Landing Page (Estática)</title>
+    <style>
+        body {
+            font-family: "Comic Sans MS";
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Banner Principal com skew() */
+        .banner {
+            background-color: #2c3e50;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            transform: skew(-3deg);
+            margin-bottom: 40px;
+            border-radius: 8px;
+        }
+
+        .banner-content {
+            /* Desfaz a inclinação no texto para manter a legibilidade */
+            transform: skew(3deg);
+        }
+
+        .banner h1 {
+            margin: 0 0 10px 0;
+        }
+
+        /* Ícones com rotate() */
+        .icon-container {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .icon {
+            display: inline-block;
+            font-size: 32px;
+            margin: 0 15px;
+            transform: rotate(12deg);
+        }
+
+        /* Botões com scale() */
+        .actions {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            padding: 12px 28px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transform: scale(1.05);
+            margin: 0 5px;
+        }
+
+        /* Cards com translate() */
+        .cards-grid {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 220px;
+            padding: 20px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            background-color: #ffffff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transform: translate(0, -5px);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Banner Principal: skew() -->
+        <header class="banner">
+            <div class="banner-content">
+                <h1>Landing Page da Empresa</h1>
+                <p>Interface estática com transformações CSS puras</p>
+            </div>
+        </header>
+
+        <!-- Ícones: rotate() -->
+        <div class="icon-container">
+            <span class="icon">⚡</span>
+            <span class="icon">🚀</span>
+            <span class="icon">🎯</span>
+        </div>
+
+        <!-- Botões: scale() -->
+        <div class="actions">
+            <button class="btn">Saiba Mais</button>
+            <button class="btn" style="background-color: #2ecc71;">Começar Agora</button>
+        </div>
+
+        <!-- Cards: translate() -->
+        <div class="cards-grid">
+            <div class="card">
+                <h3>Recurso 1</h3>
+                <p>Card posicionado com <code>translate()</code> estático.</p>
+            </div>
+            <div class="card">
+                <h3>Recurso 2</h3>
+                <p>Sem animações, transições ou efeitos de <code>:hover</code>.</p>
+            </div>
+            <div class="card">
+                <h3>Recurso 3</h3>
+                <p>Layout limpo focado puramente nas transformações pedidas.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
