@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Candidatos - TechCorp</title>
+</head>
+
+<body>
+
+    <h2>Trabalhe Conosco</h2>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend><strong>Dados Pessoais</strong></legend>
+
+            <div>
+                <label for="cand-nome">Nome completo:</label><br>
+                <input type="text" id="cand-nome" name="cand-nome" placeholder="Digite seu nome completo" minlength="5"
+                    required>
+            </div>
+            <br>
+
+            <div>
+                <label for="cand-email">E-mail:</label><br>
+                <input type="email" id="cand-email" name="cand-email" placeholder="seuemail@dominio.com" required>
+            </div>
+            <br>
+
+            <div>
+                <label for="cand-tel">Telefone / WhatsApp:</label><br>
+                <input type="tel" id="cand-tel" name="cand-tel" placeholder="(19) 98888-7777"
+                    pattern="\([0-9]{2}\) [0-9]{5}-[0-9]{4}" required>
+            </div>
+            <br>
+
+            <div>
+                <label for="cand-nascimento">Data de nascimento:</label><br>
+                <input type="date" id="cand-nascimento" name="cand-nascimento" max="2008-11-13" required>
+            </div>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><strong>Dados Profissionais</strong></legend>
+
+            <div>
+                <label for="area">Área de atuação:</label><br>
+                <select id="area" name="area" required>
+                    <option value="">Selecione uma área...</option>
+                    <option value="frontend">Desenvolvimento Front-end</option>
+                    <option value="backend">Desenvolvimento Back-end</option>
+                    <option value="fullstack">Desenvolvimento Full Stack</option>
+                    <option value="dados">Ciência de Dados / IA</option>
+                    <option value="ux">UI/UX Design</option>
+                </select>
+            </div>
+            <br>
+
+            <div>
+                <label for="salario">Pretensão salarial (R$):</label><br>
+                <input type="number" id="salario" name="salario" placeholder="Ex: 4500" min="1500" max="50000"
+                    step="100" required>
+            </div>
+            <br>
+
+            <div>
+                <label for="portfolio">Portfólio ou GitHub (URL):</label><br>
+                <input type="url" id="portfolio" name="portfolio" placeholder="https://github.com/seu-usuario" required>
+            </div>
+        </fieldset>
+
+        <br>
+        <button type="submit">Enviar Candidatura</button>
+    </form>
+
+    <a href="desavan.html">Desafio Avançado</a>
+    <a href="index.html">Atividade de Aplicação</a>
+</body>
+
+</html>

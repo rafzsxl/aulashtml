@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscrição em Evento</title>
+</head>
+<body>
+
+  <h2>Formulário de Inscrição</h2>
+
+  <form action="#" method="post">
+    <div>
+      <label for="nome">Nome completo:</label><br>
+      <input type="text" id="nome" name="nome" placeholder="Ex: Ana Clara Souza" minlength="3" maxlength="100" required>
+    </div>
+    <br>
+
+    <div>
+      <label for="email">E-mail:</label><br>
+      <input type="email" id="email" name="email" placeholder="Ex: ana.souza@email.com" required>
+    </div>
+    <br>
+
+    <div>
+      <label for="telefone">Telefone:</label><br>
+      <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" pattern="\([0-9]{2}\) [0-9]{4,5}-[0-9]{4}" required>
+    </div>
+    <br>
+
+    <div>
+      <label for="data-evento">Data do evento:</label><br>
+      <input type="date" id="data-evento" name="data-evento" min="2026-11-13" required>
+    </div>
+    <br>
+
+    <div>
+      <label for="participantes">Quantidade de participantes:</label><br>
+      <input type="number" id="participantes" name="participantes" placeholder="1 a 10" min="1" max="10" required>
+    </div>
+    <br>
+
+    <div>
+      <label for="observacoes">Observações (opcional):</label><br>
+      <textarea id="observacoes" name="observacoes" rows="4" cols="40" maxlength="300" placeholder="Restrições alimentares, necessidades de acessibilidade, etc."></textarea>
+    </div>
+    <br>
+
+    <button type="submit">Confirmar Inscrição</button>
+</form>
+
+    <a href="desavan.html">Desafio Avançado</a>
+    <a href="despro.html">Desafio Profissional</a>
+
+</body>
+</html>

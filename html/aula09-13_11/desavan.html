@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Abertura de Chamado Técnico</title>
+</head>
+<body>
+
+  <h2>Suporte Técnico - Novo Chamado</h2>
+
+  <form action="#" method="post">
+    <div>
+      <label for="equipamento">Número do equipamento (Patrimônio):</label><br>
+      <input type="text" id="equipamento" name="equipamento" placeholder="Ex: EQP-0452" minlength="4" maxlength="12" required>
+    </div>
+    <br>
+
+    <div>
+      <label for="data-chamado">Data da ocorrência:</label><br>
+      <input type="date" id="data-chamado" name="data-chamado" required>
+    </div>
+    <br>
+
+    <div>
+      <label for="prioridade">Prioridade:</label><br>
+      <select id="prioridade" name="prioridade" required>
+        <option value="">Escolha o nível de urgência...</option>
+        <option value="baixa">Baixa (Não impede o trabalho)</option>
+        <option value="media">Média (Impacto parcial)</option>
+        <option value="alta">Alta (Sistema ou máquina parada)</option>
+      </select>
+    </div>
+    <br>
+
+    <div>
+      <label for="descricao">Descrição do problema:</label><br>
+      <textarea id="descricao" name="descricao" rows="5" cols="45" minlength="20" maxlength="500" placeholder="Descreva detalhadamente o que aconteceu e mensagens de erro exibidas (mínimo 20 caracteres)." required></textarea>
+    </div>
+    <br>
+
+    <div>
+      <label for="solicitante">E-mail do solicitante:</label><br>
+      <input type="email" id="solicitante" name="solicitante" placeholder="colaborador@empresa.com.br" required>
+    </div>
+    <br>
+
+    <button type="submit">Abrir Chamado</button>
+  </form>
+    <a href="despro.html">Desafio Profissional</a>
+    <a href="index.html">Atividade de Aplicação</a>
+</body>
+</html>
